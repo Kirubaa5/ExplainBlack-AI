@@ -1,9 +1,12 @@
 from fastapi import APIRouter
-from app.api.v1.endpoints import health, auth, subjects, assessments
+from app.api.v1.endpoints import health, auth, subjects, assessments, audio, sessions
 
 api_router = APIRouter()
 api_router.include_router(health.router)
 api_router.include_router(auth.router)
 api_router.include_router(subjects.router)
 api_router.include_router(assessments.router)
+api_router.include_router(audio.router)
+api_router.include_router(sessions.router)
+
 
