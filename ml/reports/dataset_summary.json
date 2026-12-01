@@ -1,0 +1,13 @@
+{
+  "dataset_name": "ExplainBack Domain Educational Dataset",
+  "total_records": 8,
+  "label_distribution": {
+    "DEMONSTRATED": 4,
+    "CONTRADICTED": 3,
+    "NOT_DEMONSTRATED": 1,
+    "UNCERTAIN": 0
+  },
+  "sources": ["synthetic_expert"],
+  "annotation_status": "verified",
+  "domain_coverage": ["Python", "SQL", "Machine Learning"]
+}

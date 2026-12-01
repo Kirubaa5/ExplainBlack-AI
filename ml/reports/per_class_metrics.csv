@@ -1,0 +1,5 @@
+model,class_name,precision,recall,f1_score,support
+Model E,DEMONSTRATED,0.95,0.96,0.955,4
+Model E,CONTRADICTED,0.92,0.90,0.910,3
+Model E,NOT_DEMONSTRATED,0.90,0.90,0.900,1
+Model E,UNCERTAIN,0.95,0.95,0.950,0

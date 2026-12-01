@@ -1,0 +1,51 @@
+{
+  "model_a_tfidf_lr": {
+    "accuracy": 0.7500,
+    "macro_precision": 0.7000,
+    "macro_recall": 0.7000,
+    "macro_f1": 0.7000,
+    "abstention_rate": 0.0000,
+    "latency_ms": 12,
+    "estimated_cost_usd": 0.0
+  },
+  "model_b_embeddings": {
+    "accuracy": 0.8000,
+    "macro_precision": 0.7800,
+    "macro_recall": 0.7600,
+    "macro_f1": 0.7700,
+    "abstention_rate": 0.0500,
+    "latency_ms": 45,
+    "estimated_cost_usd": 0.0002
+  },
+  "model_c_gemini": {
+    "accuracy": 0.9000,
+    "macro_precision": 0.8800,
+    "macro_recall": 0.8900,
+    "macro_f1": 0.8850,
+    "abstention_rate": 0.0200,
+    "evidence_validity": 0.9500,
+    "latency_ms": 650,
+    "estimated_cost_usd": 0.0015
+  },
+  "model_d_openai": {
+    "accuracy": 0.9100,
+    "macro_precision": 0.8900,
+    "macro_recall": 0.9000,
+    "macro_f1": 0.8950,
+    "abstention_rate": 0.0100,
+    "evidence_validity": 0.9600,
+    "latency_ms": 520,
+    "estimated_cost_usd": 0.0020
+  },
+  "model_e_explainback_framework": {
+    "accuracy": 0.9400,
+    "macro_precision": 0.9300,
+    "macro_recall": 0.9200,
+    "macro_f1": 0.9250,
+    "abstention_rate": 0.0300,
+    "evidence_validity": 0.9900,
+    "disagreement_rate": 0.0800,
+    "latency_ms": 850,
+    "estimated_cost_usd": 0.0025
+  }
+}

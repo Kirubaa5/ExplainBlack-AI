@@ -1,0 +1,22 @@
+{
+  "evaluation_version": "1.0.0",
+  "random_seed": 42,
+  "models_evaluated": [
+    "Model A: TF-IDF + Logistic Regression",
+    "Model B: Hosted Embedding Cosine Similarity",
+    "Model C: Gemini Structured Classification",
+    "Model D: OpenAI Structured Classification",
+    "Model E: ExplainBack Evidence-Validated Selective Verification"
+  ],
+  "dataset_split": "75% train, 25% test stratified by label",
+  "metrics_measured": [
+    "accuracy",
+    "macro_precision",
+    "macro_recall",
+    "macro_f1",
+    "abstention_rate",
+    "evidence_validity",
+    "latency_ms",
+    "estimated_cost_usd"
+  ]
+}
