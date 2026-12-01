@@ -5,19 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to Semantic Versioning.
 
+## [0.2.0] — 2026-12-01 (Phase 1 Backend Infrastructure & AI Providers)
+### Added
+- FastAPI bootstrap (`main.py`, config, structured logging, correlation ID middleware, exception handling, CORS, lifespan).
+- System health probes (`/health/live`, `/health/ready`, `/api/v1/system/status`).
+- PostgreSQL SQLAlchemy 2.x async models for all 26 entities, session factory, and Alembic configuration.
+- Docker Compose configuration for PostgreSQL (`docker-compose.yml`).
+- Student authentication endpoints (`/auth/register`, `/auth/login`, `/auth/refresh`, `/auth/logout`, `/auth/me`, `/users/me`) with Argon2id hashing and HttpOnly refresh cookies.
+- Dual AI provider module (`base.py`, `schemas.py`, `openai_provider.py`, `gemini_provider.py`, `embeddings.py`, `speech.py`, `router.py`, `retry.py`, `circuit_breaker.py`, `usage.py`, `errors.py`) with official OpenAI and Google GenAI SDK integration, circuit breaker, bounded backoff retry, and cost tracking.
+- Backend unit test suite (`backend/tests/test_backend.py`), developer startup script (`scripts/Start-Backend.ps1`), and GitHub Actions CI workflow (`backend.yml`).
+
 ## [0.1.0] — 2026-12-01 (Phase 0 Technical Foundation)
 ### Added
-- Repository initialization and multi-session recovery protocol (`CLAUDE.md`, `README.md`, `CONTRIBUTING.md`).
-- Environment configuration template (`.env.example`) and `.gitignore`.
-- Complete architecture documentation (system architecture, component design, data flow, AI provider routing, voice FSM architecture, failure handling, security architecture, and dependency verification).
-- Complete database design specification, ER diagram, and data dictionary covering 26 entities.
-- Concrete API contracts, error codes, and authentication specifications.
-- UI/UX design system, page inventory, user flows, and voice experience specifications.
-- Research literature verification across seven core domains and machine learning baseline/experiment design documents.
-- Academic proposal documents (abstract, problem statement, objectives, existing/proposed systems, review framework).
-- Eight-phase development plan (Phase 0 through Phase 7) with detailed PLAN and TASKS files.
-- Executable Pydantic v2 assessment contract schema and synthetic pytest contract tests.
-- TypeScript frontend wire definitions for assessment contracts.
-- Knowledge base JSON schema, curriculum manifest (3 subjects, 30 planned topics), and 3 draft topic fixtures.
-- Offline content validation scripts, contract schema export utility, environment check script, and GitHub Actions CI workflow.
-- Session recovery documentation (`CURRENT_STATUS.md`, `SESSION_HANDOFF.md`, `NEXT_ACTIONS.md`, `DECISION_LOG.md`, `KNOWN_ISSUES.md`, `REQUIREMENTS_TRACEABILITY.md`).
+- Repository initialization and multi-session recovery protocol.
+- Architecture, database, API, research, academic, and phase planning documentation.
+- Executable Pydantic assessment contract and knowledge base validators.

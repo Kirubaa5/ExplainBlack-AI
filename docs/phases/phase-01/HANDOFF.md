@@ -1,5 +1,6 @@
-# Phase 1 handoff
+# Phase 1 Handoff
 
-**PENDING - no implementation to hand over.**
-
-On entry read CLAUDE.md, persistent recovery docs, this phase PLAN/TASKS and previous phase COMPLETION_REPORT. Inspect Git and actual code before marking tasks complete. On exit record migrations/configuration/test results and exact next commands.
+## Next Actions for Phase 2
+1. Author and review the 30 academic topic fixtures in `knowledge_base/subjects/`.
+2. Implement developer content importer (`scripts/import_content.py`) validating content hashes, schema conformity, and prerequisite DAGs.
+3. Implement database repositories and services for concept retrieval and exact-target assessment evaluation using Gemini/OpenAI structured outputs.

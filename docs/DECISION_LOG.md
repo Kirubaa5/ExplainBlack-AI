@@ -13,3 +13,6 @@
 | D010 | 2026-12-01 | Nested explainback-ai root on docs/phase-0 | Empty provided directory, preserve workspace; branch before initial commit |
 | D011 | 2026-12-01 | Use user-supplied ExplainBlack-AI remote only after history/privacy inspection | Preserve remote history; permission blocked inspection; never force-push |
 | D012 | 2026-12-01 | Phase 0 contracts/fixtures only, no app bootstrap | Enforce phase boundary |
+| D013 | 2026-12-01 | FastAPI lifespan manager, Pydantic v2 settings, async SQLAlchemy 2.x | Modern asynchronous Python stack for modular monolith backend |
+| D014 | 2026-12-01 | Argon2id password hashing and HttpOnly secure refresh cookies | Industry-standard credential protection and session rotation |
+| D015 | 2026-12-01 | Official OpenAI SDK and Google GenAI SDK integration with circuit breaker | Resilient dual-provider architecture with fallback and usage tracking |
