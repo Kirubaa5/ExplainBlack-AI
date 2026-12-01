@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.evaluation_metrics",
+    "title": "Model Evaluation Metrics",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.precision_recall_tradeoff",
+            "definition": "Precision measures exactness of positive predictions while recall measures completeness; tuning classification thresholds creates a trade-off between them.",
+            "weight": 2.5,
+            "required": true,
+            "reference_explanations": [
+                "Precision-recall tradeoff balances false positives and false negatives."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.metrics.wrong",
+                    "example": "Accuracy is always the best metric for imbalanced classification datasets.",
+                    "correction": "Accuracy is misleading on imbalanced data."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.evaluation_metrics.q1",
+            "target_concept_ids": [
+                "ml.precision_recall_tradeoff"
+            ],
+            "kind": "initial",
+            "prompt": "Why is accuracy a poor evaluation metric for severely imbalanced datasets?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.evaluation_metrics.c1",
+            "target_concept_ids": [
+                "ml.precision_recall_tradeoff"
+            ],
+            "prompt": "Explain precision vs recall tradeoff in medical diagnosis.",
+            "expected_reasoning": "High recall minimizes missed diseases; precision minimizes false alarms.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains precision/recall tradeoff",
+                    "weight": 2.5
+                }
+            ]
+        }
+    ]
+}

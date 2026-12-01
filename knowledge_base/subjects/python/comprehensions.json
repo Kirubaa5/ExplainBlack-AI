@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.comprehensions",
+    "title": "List and Dictionary Comprehensions",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.comprehension_readability",
+            "definition": "Comprehensions provide concise syntax for creating collections.",
+            "weight": 1.5,
+            "required": true,
+            "reference_explanations": [
+                "Comprehensions build new collections cleanly."
+            ],
+            "prerequisite_ids": [
+                "python.collections"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.comp.wrong",
+                    "example": "Comprehensions modify existing collections in place.",
+                    "correction": "Comprehensions return new collections."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.comprehensions.q1",
+            "target_concept_ids": [
+                "python.comprehension_readability"
+            ],
+            "kind": "initial",
+            "prompt": "Does a list comprehension modify a list in place or return a new one?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.comprehensions.c1",
+            "target_concept_ids": [
+                "python.comprehension_readability"
+            ],
+            "prompt": "Write a comprehension to filter even numbers and explain its execution.",
+            "expected_reasoning": "Evaluates expression over iterable with optional condition.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains comprehension semantics",
+                    "weight": 1.5
+                }
+            ]
+        }
+    ]
+}

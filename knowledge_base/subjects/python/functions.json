@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.functions",
+    "title": "Functions, Scope and Arguments",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.default_arguments",
+            "definition": "Default mutable arguments are evaluated once at function definition time.",
+            "weight": 2.5,
+            "required": true,
+            "reference_explanations": [
+                "Default mutable arguments persist across function calls."
+            ],
+            "prerequisite_ids": [
+                "python.binding"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.default_args.wrong",
+                    "example": "Default mutable arguments are re-initialized on every call.",
+                    "correction": "Default arguments are evaluated once."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.functions.q1",
+            "target_concept_ids": [
+                "python.default_arguments"
+            ],
+            "kind": "initial",
+            "prompt": "What is the pitfall of using def f(lst=[]): in Python?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.functions.c1",
+            "target_concept_ids": [
+                "python.default_arguments"
+            ],
+            "prompt": "Demonstrate why default mutable arguments cause shared state bugs.",
+            "expected_reasoning": "Evaluated at definition time.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains definition-time evaluation",
+                    "weight": 2.5
+                }
+            ]
+        }
+    ]
+}

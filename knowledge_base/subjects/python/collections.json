@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.collections",
+    "title": "Lists, Tuples, Dictionaries and Sets",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.dict_keys",
+            "definition": "Dictionary keys must be hashable objects.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Hashable types like strings and numbers can be dict keys."
+            ],
+            "prerequisite_ids": [
+                "python.immutability"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.dict_keys.wrong",
+                    "example": "Lists can be used as dictionary keys.",
+                    "correction": "Lists are unhashable and cannot be keys."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.collections.q1",
+            "target_concept_ids": [
+                "python.dict_keys"
+            ],
+            "kind": "initial",
+            "prompt": "Why can a tuple be a dictionary key while a list cannot?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.collections.c1",
+            "target_concept_ids": [
+                "python.dict_keys"
+            ],
+            "prompt": "Explain hashability requirements for dictionary keys.",
+            "expected_reasoning": "Keys must be hashable and immutable.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains hashability",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

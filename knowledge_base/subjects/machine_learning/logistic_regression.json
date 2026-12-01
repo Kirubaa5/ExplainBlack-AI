@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.logistic_regression",
+    "title": "Logistic Regression and Classification",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.sigmoid_function",
+            "definition": "Logistic regression applies the sigmoid function to linear combinations of features to output probabilities between 0 and 1.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Sigmoid maps real-valued scores to probabilities."
+            ],
+            "prerequisite_ids": [
+                "machine_learning.linear_regression"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.logistic.wrong",
+                    "example": "Logistic regression is a clustering algorithm.",
+                    "correction": "Logistic regression is a classification algorithm."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.logistic_regression.q1",
+            "target_concept_ids": [
+                "ml.sigmoid_function"
+            ],
+            "kind": "initial",
+            "prompt": "What is the purpose of the sigmoid function in logistic regression?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.logistic_regression.c1",
+            "target_concept_ids": [
+                "ml.sigmoid_function"
+            ],
+            "prompt": "Explain probability output mapping in logistic regression.",
+            "expected_reasoning": "Sigmoid bounds output between 0 and 1.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains probability bounding",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

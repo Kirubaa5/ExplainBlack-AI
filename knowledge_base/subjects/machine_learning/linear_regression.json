@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.linear_regression",
+    "title": "Linear Regression",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.linear_regression_assumptions",
+            "definition": "Linear regression assumes a linear relationship between features and target, homoscedasticity, and independence of errors.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Assumes linearity and additive errors."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.linreg.wrong",
+                    "example": "Linear regression can model complex non-linear interactions without feature transformations.",
+                    "correction": "Standard linear regression assumes linearity."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.linear_regression.q1",
+            "target_concept_ids": [
+                "ml.linear_regression_assumptions"
+            ],
+            "kind": "initial",
+            "prompt": "What key assumption does linear regression make about the relationship between variables?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.linear_regression.c1",
+            "target_concept_ids": [
+                "ml.linear_regression_assumptions"
+            ],
+            "prompt": "Explain linearity assumptions in regression.",
+            "expected_reasoning": "Linearity in parameters.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains linearity in parameters",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

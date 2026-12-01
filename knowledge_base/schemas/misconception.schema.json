@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://explainback.invalid/schemas/misconception-1.0.0.json",
+  "title": "Misconception schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "misconception_id", "associated_concept_id", "incorrect_statement", "correction", "detection_examples", "followup_question_ids"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "misconception_id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$"},
+    "associated_concept_id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$"},
+    "incorrect_statement": {"type": "string", "minLength": 1},
+    "correction": {"type": "string", "minLength": 1},
+    "detection_examples": {"type": "array", "items": {"type": "string"}},
+    "followup_question_ids": {"type": "array", "items": {"type": "string"}}
+  }
+}

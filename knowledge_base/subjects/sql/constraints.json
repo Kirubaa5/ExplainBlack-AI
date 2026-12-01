@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "sql",
+    "topic_id": "sql.constraints",
+    "title": "Constraints and Validation",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "sql.foreign_key",
+            "definition": "A foreign key enforces referential integrity between tables.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Foreign keys reference valid primary keys in parent tables."
+            ],
+            "prerequisite_ids": [
+                "sql.primary_key"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "sql.fk.wrong",
+                    "example": "Foreign keys allow inserting arbitrary orphan IDs.",
+                    "correction": "Foreign keys enforce referential integrity."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "sql.constraints.q1",
+            "target_concept_ids": [
+                "sql.foreign_key"
+            ],
+            "kind": "initial",
+            "prompt": "What is the purpose of a foreign key constraint?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "sql.constraints.c1",
+            "target_concept_ids": [
+                "sql.foreign_key"
+            ],
+            "prompt": "Explain referential integrity enforcement.",
+            "expected_reasoning": "Prevents orphan records.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains referential integrity",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

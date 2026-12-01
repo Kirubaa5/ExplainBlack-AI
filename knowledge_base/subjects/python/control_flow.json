@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.control_flow",
+    "title": "Conditional Statements",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.truthiness",
+            "definition": "Python evaluates various objects as truthy or falsy in conditional contexts.",
+            "weight": 1.5,
+            "required": true,
+            "reference_explanations": [
+                "Empty containers, zero numbers, and None are falsy."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.truthiness.wrong",
+                    "example": "Only True and False boolean literals work in ifs.",
+                    "correction": "Any object has a truth value."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.control_flow.q1",
+            "target_concept_ids": [
+                "python.truthiness"
+            ],
+            "kind": "initial",
+            "prompt": "Is an empty list evaluated as truthy or falsy?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.control_flow.c1",
+            "target_concept_ids": [
+                "python.truthiness"
+            ],
+            "prompt": "Explain how truthiness works in conditional branches.",
+            "expected_reasoning": "Built-in types evaluate to boolean truth values.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains truthiness",
+                    "weight": 1.5
+                }
+            ]
+        }
+    ]
+}

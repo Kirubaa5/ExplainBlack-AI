@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.object_oriented_programming",
+    "title": "Object-Oriented Programming and Self",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.self_parameter",
+            "definition": "The 'self' parameter refers to the specific instance upon which a method is called.",
+            "weight": 2.5,
+            "required": true,
+            "reference_explanations": [
+                "Instance methods receive the instance as self."
+            ],
+            "prerequisite_ids": [
+                "python.binding"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.self.wrong",
+                    "example": "Self is a reserved keyword built into Python syntax.",
+                    "correction": "Self is a conventional naming convention, not a keyword."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.oop.q1",
+            "target_concept_ids": [
+                "python.self_parameter"
+            ],
+            "kind": "initial",
+            "prompt": "What does 'self' represent inside a Python class method?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.oop.c1",
+            "target_concept_ids": [
+                "python.self_parameter"
+            ],
+            "prompt": "Explain instance state encapsulation using self.",
+            "expected_reasoning": "Binds methods to instance data.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains instance binding",
+                    "weight": 2.5
+                }
+            ]
+        }
+    ]
+}

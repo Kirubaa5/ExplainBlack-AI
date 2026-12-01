@@ -1,0 +1,82 @@
+[
+    {
+        "example_id": "ex_001",
+        "concept_id": "python.binding",
+        "topic_id": "python.variables",
+        "reference_statement": "A Python assignment binds a name to an object.",
+        "student_answer": "Assignment in Python just makes a name point to an object in memory without copying it.",
+        "label": "DEMONSTRATED",
+        "source": "synthetic_expert",
+        "annotation_status": "verified"
+    },
+    {
+        "example_id": "ex_002",
+        "concept_id": "python.binding",
+        "topic_id": "python.variables",
+        "reference_statement": "A Python assignment binds a name to an object.",
+        "student_answer": "Assignment always duplicates the object into a brand new memory location.",
+        "label": "CONTRADICTED",
+        "source": "synthetic_expert",
+        "annotation_status": "verified"
+    },
+    {
+        "example_id": "ex_003",
+        "concept_id": "python.shared_mutation",
+        "topic_id": "python.variables",
+        "reference_statement": "Two names can reference the same mutable list and observe its mutation.",
+        "student_answer": "Both variables reference the exact same list, so appending to one changes what both see.",
+        "label": "DEMONSTRATED",
+        "source": "synthetic_expert",
+        "annotation_status": "verified"
+    },
+    {
+        "example_id": "ex_004",
+        "concept_id": "python.shared_mutation",
+        "topic_id": "python.variables",
+        "reference_statement": "Two names can reference the same mutable list and observe its mutation.",
+        "student_answer": "I don't know how lists work.",
+        "label": "NOT_DEMONSTRATED",
+        "source": "synthetic_expert",
+        "annotation_status": "verified"
+    },
+    {
+        "example_id": "ex_005",
+        "concept_id": "sql.where_filtering",
+        "topic_id": "sql.select_filter",
+        "reference_statement": "The WHERE clause filters rows prior to aggregation.",
+        "student_answer": "WHERE filters rows before group by aggregation happens.",
+        "label": "DEMONSTRATED",
+        "source": "synthetic_expert",
+        "annotation_status": "verified"
+    },
+    {
+        "example_id": "ex_006",
+        "concept_id": "sql.where_filtering",
+        "topic_id": "sql.select_filter",
+        "reference_statement": "The WHERE clause filters rows prior to aggregation.",
+        "student_answer": "WHERE is used after HAVING to filter aggregated summaries.",
+        "label": "CONTRADICTED",
+        "source": "synthetic_expert",
+        "annotation_status": "verified"
+    },
+    {
+        "example_id": "ex_007",
+        "concept_id": "ml.supervised_vs_unsupervised",
+        "topic_id": "machine_learning.learning_paradigms",
+        "reference_statement": "Supervised learning uses labeled target data, whereas unsupervised learning finds structure in unlabeled data.",
+        "student_answer": "Supervised learning trains with labeled targets while unsupervised uses unlabeled data.",
+        "label": "DEMONSTRATED",
+        "source": "synthetic_expert",
+        "annotation_status": "verified"
+    },
+    {
+        "example_id": "ex_008",
+        "concept_id": "ml.supervised_vs_unsupervised",
+        "topic_id": "machine_learning.learning_paradigms",
+        "reference_statement": "Supervised learning uses labeled target data, whereas unsupervised learning finds structure in unlabeled data.",
+        "student_answer": "Unsupervised learning requires target labels just like supervised learning.",
+        "label": "CONTRADICTED",
+        "source": "synthetic_expert",
+        "annotation_status": "verified"
+    }
+]

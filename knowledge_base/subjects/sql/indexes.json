@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "sql",
+    "topic_id": "sql.indexes",
+    "title": "Indexes and Performance",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "sql.index_tradeoff",
+            "definition": "Indexes speed up SELECT queries but add overhead to INSERT, UPDATE, and DELETE operations.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Indexes accelerate reads at the cost of write performance."
+            ],
+            "prerequisite_ids": [
+                "sql.primary_key"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "sql.index.wrong",
+                    "example": "Creating an index on every single column always maximizes overall database performance.",
+                    "correction": "Indexes slow down writes and consume storage."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "sql.indexes.q1",
+            "target_concept_ids": [
+                "sql.index_tradeoff"
+            ],
+            "kind": "initial",
+            "prompt": "What is the performance trade-off of adding many indexes to a table?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "sql.indexes.c1",
+            "target_concept_ids": [
+                "sql.index_tradeoff"
+            ],
+            "prompt": "Explain read vs write performance tradeoffs with indexes.",
+            "expected_reasoning": "Faster reads, slower writes.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains read/write tradeoff",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

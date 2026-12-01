@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.cross_validation",
+    "title": "Cross-Validation",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.k_fold_cv",
+            "definition": "K-fold cross-validation partitions data into K subsets, training on K-1 folds and validating on the remaining fold K times to produce robust performance estimates.",
+            "weight": 2.5,
+            "required": true,
+            "reference_explanations": [
+                "K-fold cross validation averages performance across K validation splits."
+            ],
+            "prerequisite_ids": [
+                "machine_learning.data_splitting"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.cv.wrong",
+                    "example": "Cross-validation is used to train the final production model parameters directly.",
+                    "correction": "CV evaluates model stability and hyperparameter tuning."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.cross_validation.q1",
+            "target_concept_ids": [
+                "ml.k_fold_cv"
+            ],
+            "kind": "initial",
+            "prompt": "What is the primary advantage of K-fold cross-validation over a single train-test split?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.cross_validation.c1",
+            "target_concept_ids": [
+                "ml.k_fold_cv"
+            ],
+            "prompt": "Explain robust performance estimation using K folds.",
+            "expected_reasoning": "Uses all data for training and validation across folds.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains multi-fold evaluation",
+                    "weight": 2.5
+                }
+            ]
+        }
+    ]
+}

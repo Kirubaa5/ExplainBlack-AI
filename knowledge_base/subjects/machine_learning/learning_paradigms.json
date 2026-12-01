@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.learning_paradigms",
+    "title": "Supervised and Unsupervised Learning",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.supervised_vs_unsupervised",
+            "definition": "Supervised learning uses labeled target data, whereas unsupervised learning finds structure in unlabeled data.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Supervised algorithms require ground truth labels."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.sup.wrong",
+                    "example": "Clustering algorithms require explicit target labels during training.",
+                    "correction": "Clustering is unsupervised and uses no target labels."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.learning_paradigms.q1",
+            "target_concept_ids": [
+                "ml.supervised_vs_unsupervised"
+            ],
+            "kind": "initial",
+            "prompt": "What is the primary difference in data requirements between supervised and unsupervised learning?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.learning_paradigms.c1",
+            "target_concept_ids": [
+                "ml.supervised_vs_unsupervised"
+            ],
+            "prompt": "Classify spam detection and customer segmentation into paradigms.",
+            "expected_reasoning": "Spam is supervised; segmentation is unsupervised.",
+            "rubric_steps": [
+                {
+                    "criterion": "Correctly classifies paradigms",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

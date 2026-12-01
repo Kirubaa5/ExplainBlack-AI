@@ -66,8 +66,7 @@ class Settings(BaseSettings):
     default_timezone: str = Field(default="Asia/Kolkata", validation_alias="DEFAULT_TIMEZONE")
 
     @field_validator("secret_key")
-    @classmethod
-    val_secret(cls, v: str) -> str:
+    def val_secret(cls, v: str) -> str:
         if len(v) < 32 and not v.startswith("dev_"):
             raise ValueError("JWT_SECRET_KEY must be at least 32 bytes in production")
         return v

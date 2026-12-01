@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "sql",
+    "topic_id": "sql.relational_model",
+    "title": "Relational Model Fundamentals",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "sql.primary_key",
+            "definition": "A primary key uniquely identifies each record in a relation.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Primary keys are unique and non-null."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "sql.pk.wrong",
+                    "example": "Primary keys can contain duplicate values.",
+                    "correction": "Primary keys must be unique."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "sql.relational_model.q1",
+            "target_concept_ids": [
+                "sql.primary_key"
+            ],
+            "kind": "initial",
+            "prompt": "What constraints does a primary key enforce?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "sql.relational_model.c1",
+            "target_concept_ids": [
+                "sql.primary_key"
+            ],
+            "prompt": "Explain integrity guarantees of primary keys.",
+            "expected_reasoning": "Uniqueness and not null.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains PK constraints",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

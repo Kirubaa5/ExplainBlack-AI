@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.operators",
+    "title": "Operators and Precedence",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.identity_vs_equality",
+            "definition": "The 'is' operator checks object identity while '==' checks value equality.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "'is' checks memory address identity, '==' checks value equality."
+            ],
+            "prerequisite_ids": [
+                "python.binding"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.identity.wrong",
+                    "example": "'is' and '==' always mean the same thing.",
+                    "correction": "'is' checks identity."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.operators.q1",
+            "target_concept_ids": [
+                "python.identity_vs_equality"
+            ],
+            "kind": "initial",
+            "prompt": "What is the difference between a == b and a is b?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.operators.c1",
+            "target_concept_ids": [
+                "python.identity_vs_equality"
+            ],
+            "prompt": "Compare identity and equality for two lists with identical elements.",
+            "expected_reasoning": "Equal values but distinct identity.",
+            "rubric_steps": [
+                {
+                    "criterion": "Distinguishes identity and equality",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

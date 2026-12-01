@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "sql",
+    "topic_id": "sql.transactions",
+    "title": "Transactions and ACID Properties",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "sql.acid_atomicity",
+            "definition": "Atomicity ensures all operations in a transaction succeed or all are rolled back.",
+            "weight": 2.5,
+            "required": true,
+            "reference_explanations": [
+                "Transactions are all-or-nothing units of work."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "sql.atomicity.wrong",
+                    "example": "Partially successful transactions leave partial changes committed.",
+                    "correction": "Atomicity ensures rollbacks on partial failure."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "sql.transactions.q1",
+            "target_concept_ids": [
+                "sql.acid_atomicity"
+            ],
+            "kind": "initial",
+            "prompt": "What does the Atomicity property guarantee in ACID?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "sql.transactions.c1",
+            "target_concept_ids": [
+                "sql.acid_atomicity"
+            ],
+            "prompt": "Explain transaction rollbacks on error.",
+            "expected_reasoning": "All-or-nothing execution.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains all-or-nothing guarantee",
+                    "weight": 2.5
+                }
+            ]
+        }
+    ]
+}

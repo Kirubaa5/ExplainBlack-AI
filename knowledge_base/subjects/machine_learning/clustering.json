@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.clustering",
+    "title": "K-Means Clustering",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.kmeans_centroids",
+            "definition": "K-means clustering iteratively assigns points to the nearest cluster centroid and updates centroids as cluster means.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "K-means alternates assignment and centroid update steps."
+            ],
+            "prerequisite_ids": [
+                "machine_learning.learning_paradigms"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.kmeans.wrong",
+                    "example": "K-means requires no specification of the number of clusters K beforehand.",
+                    "correction": "K must be specified in advance."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.clustering.q1",
+            "target_concept_ids": [
+                "ml.kmeans_centroids"
+            ],
+            "kind": "initial",
+            "prompt": "What parameter must be provided beforehand when running K-means clustering?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.clustering.c1",
+            "target_concept_ids": [
+                "ml.kmeans_centroids"
+            ],
+            "prompt": "Explain the iterative expectation-maximization steps in K-means.",
+            "expected_reasoning": "Assignment and update steps.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains iterative convergence",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "sql",
+    "topic_id": "sql.normalization",
+    "title": "Database Normalization",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "sql.third_normal_form",
+            "definition": "Third Normal Form eliminates transitive dependencies where non-key attributes depend on other non-key attributes.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "3NF removes transitive dependencies."
+            ],
+            "prerequisite_ids": [
+                "sql.primary_key"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "sql.3nf.wrong",
+                    "example": "Normalization means putting all data into a single wide table.",
+                    "correction": "Normalization decomposes tables to reduce redundancy."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "sql.normalization.q1",
+            "target_concept_ids": [
+                "sql.third_normal_form"
+            ],
+            "kind": "initial",
+            "prompt": "What anomaly does Third Normal Form prevent?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "sql.normalization.c1",
+            "target_concept_ids": [
+                "sql.third_normal_form"
+            ],
+            "prompt": "Explain transitive dependency elimination in 3NF.",
+            "expected_reasoning": "Removes non-key dependency.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains transitive dependency removal",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

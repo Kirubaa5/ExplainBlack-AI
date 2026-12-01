@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.overfitting_regularization",
+    "title": "Overfitting and Regularization",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.l2_regularization",
+            "definition": "L2 regularization (Ridge) adds a penalty proportional to the sum of squared coefficients to prevent overfitting.",
+            "weight": 2.5,
+            "required": true,
+            "reference_explanations": [
+                "L2 penalizes large coefficient weights."
+            ],
+            "prerequisite_ids": [
+                "machine_learning.linear_regression"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.reg.wrong",
+                    "example": "Regularization increases training error by making models fit training noise better.",
+                    "correction": "Regularization penalizes complexity to improve generalization."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.overfitting_regularization.q1",
+            "target_concept_ids": [
+                "ml.l2_regularization"
+            ],
+            "kind": "initial",
+            "prompt": "How does L2 regularization discourage overfitting in linear models?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.overfitting_regularization.c1",
+            "target_concept_ids": [
+                "ml.l2_regularization"
+            ],
+            "prompt": "Explain coefficient shrinkage via Ridge regularization.",
+            "expected_reasoning": "Penalizes squared weights.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains penalty mechanism",
+                    "weight": 2.5
+                }
+            ]
+        }
+    ]
+}

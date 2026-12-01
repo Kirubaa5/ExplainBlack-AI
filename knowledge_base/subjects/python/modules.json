@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.modules",
+    "title": "Modules and Packages",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.import_sys_path",
+            "definition": "Python locates modules by searching sys.path directories.",
+            "weight": 1.5,
+            "required": true,
+            "reference_explanations": [
+                "Imports search sys.path."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.import.wrong",
+                    "example": "Python searches the entire hard drive for imported modules.",
+                    "correction": "Imports search sys.path."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.modules.q1",
+            "target_concept_ids": [
+                "python.import_sys_path"
+            ],
+            "kind": "initial",
+            "prompt": "Where does Python look when you execute an import statement?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.modules.c1",
+            "target_concept_ids": [
+                "python.import_sys_path"
+            ],
+            "prompt": "Explain module resolution via sys.path.",
+            "expected_reasoning": "Python checks sys.path entries sequentially.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains sys.path resolution",
+                    "weight": 1.5
+                }
+            ]
+        }
+    ]
+}

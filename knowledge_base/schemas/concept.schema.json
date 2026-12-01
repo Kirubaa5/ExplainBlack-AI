@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://explainback.invalid/schemas/concept-1.0.0.json",
+  "title": "Concept schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "concept_id", "canonical_statement", "explanation", "acceptable_paraphrases", "importance_weight", "mandatory", "prerequisite_concept_ids", "source_reference"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "concept_id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$"},
+    "canonical_statement": {"type": "string", "minLength": 1},
+    "explanation": {"type": "string", "minLength": 1},
+    "acceptable_paraphrases": {"type": "array", "items": {"type": "string"}},
+    "importance_weight": {"type": "number", "minimum": 0.1},
+    "mandatory": {"type": "boolean"},
+    "prerequisite_concept_ids": {"type": "array", "items": {"type": "string"}},
+    "source_reference": {"type": "string", "minLength": 1}
+  }
+}

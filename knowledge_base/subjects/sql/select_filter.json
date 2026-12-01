@@ -1,88 +1,54 @@
 {
-    "schema_version":  "1.0.0",
-    "content_version":  "0.1.0",
-    "subject_id":  "sql",
-    "topic_id":  "sql.select_filter",
-    "title":  "Row filtering and null",
-    "rubric_version":  "0.1.0",
-    "status":  "draft",
-    "concepts":  [
-                     {
-                         "reference_explanations":  [
-                                                        "WHERE retains rows for which its predicate evaluates to TRUE."
-                                                    ],
-                         "misconceptions":  [
-                                                {
-                                                    "correction":  "WHERE retains rows for which its predicate evaluates to TRUE.",
-                                                    "example":  "WHERE always keeps all rows.",
-                                                    "misconception_id":  "sql.where_filter.wrong"
-                                                }
-                                            ],
-                         "weight":  1,
-                         "concept_id":  "sql.where_filter",
-                         "definition":  "WHERE retains rows for which its predicate evaluates to TRUE.",
-                         "required":  true,
-                         "prerequisite_ids":  [
-
-                                              ]
-                     },
-                     {
-                         "reference_explanations":  [
-                                                        "NULL comparisons use unknown; IS NULL tests for a null value."
-                                                    ],
-                         "misconceptions":  [
-                                                {
-                                                    "correction":  "NULL comparisons use unknown; IS NULL tests for a null value.",
-                                                    "example":  "column = NULL is true when the column is null.",
-                                                    "misconception_id":  "sql.null_predicate.wrong"
-                                                }
-                                            ],
-                         "weight":  2,
-                         "concept_id":  "sql.null_predicate",
-                         "definition":  "NULL comparisons use unknown; IS NULL tests for a null value.",
-                         "required":  true,
-                         "prerequisite_ids":  [
-                                                  "sql.where_filter"
-                                              ]
-                     }
-                 ],
-    "questions":  [
-                      {
-                          "prompt":  "What does WHERE do to rows for which a predicate is false?",
-                          "question_id":  "sql.where_filter.initial",
-                          "target_concept_ids":  [
-                                                     "sql.where_filter"
-                                                 ],
-                          "kind":  "initial"
-                      },
-                      {
-                          "prompt":  "How would you select rows whose email is missing?",
-                          "question_id":  "sql.null_predicate.clarify",
-                          "target_concept_ids":  [
-                                                     "sql.null_predicate"
-                                                 ],
-                          "kind":  "clarification"
-                      }
-                  ],
-    "challenges":  [
-                       {
-                           "expected_reasoning":  "WHERE retains rows for which its predicate evaluates to TRUE. NULL comparisons use unknown; IS NULL tests for a null value.",
-                           "rubric_steps":  [
-                                                {
-                                                    "weight":  1,
-                                                    "criterion":  "WHERE retains rows for which its predicate evaluates to TRUE."
-                                                },
-                                                {
-                                                    "weight":  2,
-                                                    "criterion":  "NULL comparisons use unknown; IS NULL tests for a null value."
-                                                }
-                                            ],
-                           "prompt":  "A contact list has NULL email values. Explain why email = NULL does not select them and give the correct predicate.",
-                           "challenge_id":  "sql.select_filter.challenge",
-                           "target_concept_ids":  [
-                                                      "sql.where_filter",
-                                                      "sql.null_predicate"
-                                                  ]
-                       }
-                   ]
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "sql",
+    "topic_id": "sql.select_filter",
+    "title": "SELECT and Filtering with WHERE",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "sql.where_filtering",
+            "definition": "The WHERE clause filters rows prior to aggregation.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "WHERE filters individual table rows."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "sql.where.wrong",
+                    "example": "WHERE filters grouped aggregate results.",
+                    "correction": "WHERE filters pre-aggregation rows; HAVING filters aggregates."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "sql.select_filter.q1",
+            "target_concept_ids": [
+                "sql.where_filtering"
+            ],
+            "kind": "initial",
+            "prompt": "When is the WHERE clause evaluated in a SQL query lifecycle?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "sql.select_filter.c1",
+            "target_concept_ids": [
+                "sql.where_filtering"
+            ],
+            "prompt": "Explain row filtering order of execution.",
+            "expected_reasoning": "Evaluated before grouping.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains row filtering order",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
 }

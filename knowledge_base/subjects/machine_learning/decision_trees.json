@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.decision_trees",
+    "title": "Decision Trees",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.impurity_measures",
+            "definition": "Decision trees split nodes by maximizing information gain or minimizing Gini impurity.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Splits are chosen using impurity reduction metrics."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.tree.wrong",
+                    "example": "Decision trees never overfit if grown indefinitely without depth limits.",
+                    "correction": "Deep trees easily overfit training data."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.decision_trees.q1",
+            "target_concept_ids": [
+                "ml.impurity_measures"
+            ],
+            "kind": "initial",
+            "prompt": "How does a decision tree algorithm decide where to make a split?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.decision_trees.c1",
+            "target_concept_ids": [
+                "ml.impurity_measures"
+            ],
+            "prompt": "Explain Gini impurity reduction.",
+            "expected_reasoning": "Measures node purity.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains impurity reduction",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

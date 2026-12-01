@@ -1,88 +1,74 @@
 {
-    "schema_version":  "1.0.0",
-    "content_version":  "0.1.0",
-    "subject_id":  "python",
-    "topic_id":  "python.variables",
-    "title":  "Names and shared mutable objects",
-    "rubric_version":  "0.1.0",
-    "status":  "draft",
-    "concepts":  [
-                     {
-                         "reference_explanations":  [
-                                                        "A Python assignment binds a name to an object."
-                                                    ],
-                         "misconceptions":  [
-                                                {
-                                                    "correction":  "A Python assignment binds a name to an object.",
-                                                    "example":  "Assignment always makes a separate copy of the object.",
-                                                    "misconception_id":  "python.binding.wrong"
-                                                }
-                                            ],
-                         "weight":  1,
-                         "concept_id":  "python.binding",
-                         "definition":  "A Python assignment binds a name to an object.",
-                         "required":  true,
-                         "prerequisite_ids":  [
-
-                                              ]
-                     },
-                     {
-                         "reference_explanations":  [
-                                                        "Two names can reference the same mutable list and observe its mutation."
-                                                    ],
-                         "misconceptions":  [
-                                                {
-                                                    "correction":  "Two names can reference the same mutable list and observe its mutation.",
-                                                    "example":  "Appending through one alias cannot change what another alias observes.",
-                                                    "misconception_id":  "python.shared_mutation.wrong"
-                                                }
-                                            ],
-                         "weight":  2,
-                         "concept_id":  "python.shared_mutation",
-                         "definition":  "Two names can reference the same mutable list and observe its mutation.",
-                         "required":  true,
-                         "prerequisite_ids":  [
-                                                  "python.binding"
-                                              ]
-                     }
-                 ],
-    "questions":  [
-                      {
-                          "prompt":  "If b = a and a is a list, what does assignment do?",
-                          "question_id":  "python.binding.initial",
-                          "target_concept_ids":  [
-                                                     "python.binding"
-                                                 ],
-                          "kind":  "initial"
-                      },
-                      {
-                          "prompt":  "After b.append(3), what does a contain and why?",
-                          "question_id":  "python.shared_mutation.clarify",
-                          "target_concept_ids":  [
-                                                     "python.shared_mutation"
-                                                 ],
-                          "kind":  "clarification"
-                      }
-                  ],
-    "challenges":  [
-                       {
-                           "expected_reasoning":  "A Python assignment binds a name to an object. Two names can reference the same mutable list and observe its mutation.",
-                           "rubric_steps":  [
-                                                {
-                                                    "weight":  1,
-                                                    "criterion":  "A Python assignment binds a name to an object."
-                                                },
-                                                {
-                                                    "weight":  2,
-                                                    "criterion":  "Two names can reference the same mutable list and observe its mutation."
-                                                }
-                                            ],
-                           "prompt":  "A shopping list is assigned to two names. One view appends an item. Explain what both views show.",
-                           "challenge_id":  "python.variables.challenge",
-                           "target_concept_ids":  [
-                                                      "python.binding",
-                                                      "python.shared_mutation"
-                                                  ]
-                       }
-                   ]
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.variables",
+    "title": "Names and shared mutable objects",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.binding",
+            "definition": "A Python assignment binds a name to an object.",
+            "weight": 1.0,
+            "required": true,
+            "reference_explanations": [
+                "A Python assignment binds a name to an object."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.binding.wrong",
+                    "example": "Assignment always makes a separate copy of the object.",
+                    "correction": "A Python assignment binds a name to an object."
+                }
+            ]
+        },
+        {
+            "concept_id": "python.shared_mutation",
+            "definition": "Two names can reference the same mutable list and observe its mutation.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Two names can reference the same mutable list and observe its mutation."
+            ],
+            "prerequisite_ids": [
+                "python.binding"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.shared_mutation.wrong",
+                    "example": "Appending through one alias cannot change what another alias observes.",
+                    "correction": "Two names can reference the same mutable list and observe its mutation."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.variables.q1",
+            "target_concept_ids": [
+                "python.binding"
+            ],
+            "kind": "initial",
+            "prompt": "If b = a and a is a list, what does assignment do?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.variables.c1",
+            "target_concept_ids": [
+                "python.binding",
+                "python.shared_mutation"
+            ],
+            "prompt": "A shopping list is assigned to two names. One view appends an item. Explain what both views show.",
+            "expected_reasoning": "Assignment binds names; mutable objects show shared state.",
+            "rubric_steps": [
+                {
+                    "criterion": "Assignment binds name",
+                    "weight": 1.0
+                }
+            ]
+        }
+    ]
 }

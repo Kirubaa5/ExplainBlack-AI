@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "sql",
+    "topic_id": "sql.aggregation",
+    "title": "Aggregate Functions",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "sql.aggregates_nulls",
+            "definition": "Standard aggregate functions ignore NULL values except COUNT(*).",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "SUM and AVG omit NULLs."
+            ],
+            "prerequisite_ids": [
+                "sql.where_filtering"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "sql.agg_null.wrong",
+                    "example": "SUM treats NULL as zero.",
+                    "correction": "SUM ignores NULLs."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "sql.aggregation.q1",
+            "target_concept_ids": [
+                "sql.aggregates_nulls"
+            ],
+            "kind": "initial",
+            "prompt": "How do aggregate functions like SUM and AVG handle NULL values?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "sql.aggregation.c1",
+            "target_concept_ids": [
+                "sql.aggregates_nulls"
+            ],
+            "prompt": "Explain how NULLs affect AVG calculations.",
+            "expected_reasoning": "NULL rows are omitted from count and sum.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains omission of NULLs",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

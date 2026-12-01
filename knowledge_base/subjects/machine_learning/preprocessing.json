@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "machine_learning",
+    "topic_id": "machine_learning.preprocessing",
+    "title": "Feature Engineering and Scaling",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "ml.feature_scaling",
+            "definition": "Feature scaling ensures all features contribute equally to objective functions in models sensitive to feature magnitudes.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Scaling normalizes feature ranges."
+            ],
+            "prerequisite_ids": [],
+            "misconceptions": [
+                {
+                    "misconception_id": "ml.scale.wrong",
+                    "example": "Tree-based models are highly sensitive to feature scaling.",
+                    "correction": "Decision trees are invariant to monotonic feature scaling."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "machine_learning.preprocessing.q1",
+            "target_concept_ids": [
+                "ml.feature_scaling"
+            ],
+            "kind": "initial",
+            "prompt": "Do decision tree models require feature scaling?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "machine_learning.preprocessing.c1",
+            "target_concept_ids": [
+                "ml.feature_scaling"
+            ],
+            "prompt": "Explain why gradient descent benefits from feature scaling.",
+            "expected_reasoning": "Prevents elongated loss contours.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains gradient descent contour impact",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

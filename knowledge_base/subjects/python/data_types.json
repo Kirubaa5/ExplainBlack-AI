@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.data_types",
+    "title": "Built-in Data Types and Immutability",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.immutability",
+            "definition": "Immutable types like strings and tuples cannot be modified in place.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "Immutable types cannot be changed after creation."
+            ],
+            "prerequisite_ids": [
+                "python.binding"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.immutability.wrong",
+                    "example": "You can modify characters of a string in place.",
+                    "correction": "Strings are immutable."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.data_types.q1",
+            "target_concept_ids": [
+                "python.immutability"
+            ],
+            "kind": "initial",
+            "prompt": "Why does attempting to modify a string index raise a TypeError?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.data_types.c1",
+            "target_concept_ids": [
+                "python.immutability"
+            ],
+            "prompt": "Explain immutability with a string example.",
+            "expected_reasoning": "New string object is created on modification.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explanation of immutability",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}

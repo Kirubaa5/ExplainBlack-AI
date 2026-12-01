@@ -1,0 +1,56 @@
+{
+    "schema_version": "1.0.0",
+    "content_version": "1.0.0",
+    "subject_id": "python",
+    "topic_id": "python.exceptions",
+    "title": "Exception Handling",
+    "rubric_version": "1.0.0",
+    "status": "reviewed",
+    "concepts": [
+        {
+            "concept_id": "python.try_except_else_finally",
+            "definition": "Exception handling structures allow graceful error recovery with optional else and cleanup in finally.",
+            "weight": 2.0,
+            "required": true,
+            "reference_explanations": [
+                "try-except-else-finally manages exceptions and cleanup."
+            ],
+            "prerequisite_ids": [
+                "python.control_flow"
+            ],
+            "misconceptions": [
+                {
+                    "misconception_id": "python.finally.wrong",
+                    "example": "Finally block only executes if an exception occurs.",
+                    "correction": "Finally always executes."
+                }
+            ]
+        }
+    ],
+    "questions": [
+        {
+            "question_id": "python.exceptions.q1",
+            "target_concept_ids": [
+                "python.try_except_else_finally"
+            ],
+            "kind": "initial",
+            "prompt": "When does the 'finally' block execute in Python?"
+        }
+    ],
+    "challenges": [
+        {
+            "challenge_id": "python.exceptions.c1",
+            "target_concept_ids": [
+                "python.try_except_else_finally"
+            ],
+            "prompt": "Explain the role of else vs finally in exception handling.",
+            "expected_reasoning": "Else runs if no exception; finally runs regardless.",
+            "rubric_steps": [
+                {
+                    "criterion": "Explains else and finally",
+                    "weight": 2.0
+                }
+            ]
+        }
+    ]
+}
