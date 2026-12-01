@@ -1,0 +1,4 @@
+# Provisional validation dependencies; NOT a resolved production lockfile.
+pydantic>=2.10,<3
+pytest>=8,<10
+jsonschema>=4.23,<5

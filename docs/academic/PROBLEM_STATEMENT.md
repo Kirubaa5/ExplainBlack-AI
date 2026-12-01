@@ -1,0 +1,4 @@
+# Problem statement
+Recognition and fluent repetition do not necessarily demonstrate explanatory understanding or transfer. A single similarity/aggregate score can conflate omitted concepts, explicit misconceptions and insufficient evidence. Students need actionable concept-level feedback without being told that unmentioned knowledge is certainly wrong.
+
+Design a consumer-hardware-feasible, student-only system that captures text or speech, assesses atomic concepts with auditable evidence, adapts questions, exposes confidence/evidence mismatch and schedules retrieval. Constraints: hosted-model uncertainty, transcription errors, sparse data, privacy, budget and no institutional/admin systems. Success is measured by adjudicated label/evidence agreement and usable feedback, not by claiming to measure an unknowable internal mental state directly.

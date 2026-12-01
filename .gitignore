@@ -1,0 +1,43 @@
+# Local credentials/configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+# Dependencies/builds
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+coverage/
+htmlcov/
+*.egg-info/
+# Private data and generated artifacts
+recordings/
+transcripts/
+uploads/
+ml/datasets/private/
+ml/datasets/raw/
+*.wav
+*.mp3
+*.webm
+*.ogg
+*.mp4
+*.sqlite*
+*.dump
+*.log
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local validation output
+.validation/

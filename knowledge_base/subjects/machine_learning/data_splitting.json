@@ -1,0 +1,88 @@
+{
+    "schema_version":  "1.0.0",
+    "content_version":  "0.1.0",
+    "subject_id":  "machine_learning",
+    "topic_id":  "machine_learning.data_splitting",
+    "title":  "Held-out evaluation and leakage",
+    "rubric_version":  "0.1.0",
+    "status":  "draft",
+    "concepts":  [
+                     {
+                         "reference_explanations":  [
+                                                        "A held-out test set estimates performance on data not used for fitting or selection."
+                                                    ],
+                         "misconceptions":  [
+                                                {
+                                                    "correction":  "A held-out test set estimates performance on data not used for fitting or selection.",
+                                                    "example":  "Choose the best model by repeatedly optimizing against the test set.",
+                                                    "misconception_id":  "machine_learning.held_out.wrong"
+                                                }
+                                            ],
+                         "weight":  1,
+                         "concept_id":  "machine_learning.held_out",
+                         "definition":  "A held-out test set estimates performance on data not used for fitting or selection.",
+                         "required":  true,
+                         "prerequisite_ids":  [
+
+                                              ]
+                     },
+                     {
+                         "reference_explanations":  [
+                                                        "Preprocessing statistics must be fitted on training data and applied to held-out data."
+                                                    ],
+                         "misconceptions":  [
+                                                {
+                                                    "correction":  "Preprocessing statistics must be fitted on training data and applied to held-out data.",
+                                                    "example":  "Fit scaling on all data before splitting to make the test fair.",
+                                                    "misconception_id":  "machine_learning.preprocessing_leakage.wrong"
+                                                }
+                                            ],
+                         "weight":  2,
+                         "concept_id":  "machine_learning.preprocessing_leakage",
+                         "definition":  "Preprocessing statistics must be fitted on training data and applied to held-out data.",
+                         "required":  true,
+                         "prerequisite_ids":  [
+                                                  "machine_learning.held_out"
+                                              ]
+                     }
+                 ],
+    "questions":  [
+                      {
+                          "prompt":  "Why keep a test set separate from model fitting?",
+                          "question_id":  "machine_learning.held_out.initial",
+                          "target_concept_ids":  [
+                                                     "machine_learning.held_out"
+                                                 ],
+                          "kind":  "initial"
+                      },
+                      {
+                          "prompt":  "Where should a scaler learn its mean and variance?",
+                          "question_id":  "machine_learning.preprocessing_leakage.clarify",
+                          "target_concept_ids":  [
+                                                     "machine_learning.preprocessing_leakage"
+                                                 ],
+                          "kind":  "clarification"
+                      }
+                  ],
+    "challenges":  [
+                       {
+                           "expected_reasoning":  "A held-out test set estimates performance on data not used for fitting or selection. Preprocessing statistics must be fitted on training data and applied to held-out data.",
+                           "rubric_steps":  [
+                                                {
+                                                    "weight":  1,
+                                                    "criterion":  "A held-out test set estimates performance on data not used for fitting or selection."
+                                                },
+                                                {
+                                                    "weight":  2,
+                                                    "criterion":  "Preprocessing statistics must be fitted on training data and applied to held-out data."
+                                                }
+                                            ],
+                           "prompt":  "A team standardizes the whole dataset then splits it. Identify the leakage and propose a corrected pipeline.",
+                           "challenge_id":  "machine_learning.data_splitting.challenge",
+                           "target_concept_ids":  [
+                                                      "machine_learning.held_out",
+                                                      "machine_learning.preprocessing_leakage"
+                                                  ]
+                       }
+                   ]
+}

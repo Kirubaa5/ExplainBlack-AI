@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://explainback.invalid/schemas/topic-1.0.0.json",
+  "title": "Versioned academic topic (Phase 0)",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "content_version", "subject_id", "topic_id", "title", "rubric_version", "status", "concepts", "questions", "challenges"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "content_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "subject_id": {"$ref": "#/$defs/key"}, "topic_id": {"$ref": "#/$defs/key"},
+    "title": {"type": "string", "minLength": 1},
+    "rubric_version": {"type": "string", "minLength": 1},
+    "status": {"enum": ["draft", "reviewed"]},
+    "concepts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/concept"}},
+    "questions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/question"}},
+    "challenges": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/challenge"}}
+  },
+  "$defs": {
+    "key": {"type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$"},
+    "keys": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/key"}},
+    "concept": {
+      "type": "object", "additionalProperties": false,
+      "required": ["concept_id", "definition", "weight", "required", "reference_explanations", "prerequisite_ids", "misconceptions"],
+      "properties": {
+        "concept_id": {"$ref": "#/$defs/key"}, "definition": {"type": "string", "minLength": 1},
+        "weight": {"type": "number", "exclusiveMinimum": 0}, "required": {"const": true},
+        "reference_explanations": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "prerequisite_ids": {"$ref": "#/$defs/keys"},
+        "misconceptions": {"type": "array", "minItems": 1, "items": {
+          "type": "object", "additionalProperties": false, "required": ["misconception_id", "example", "correction"],
+          "properties": {"misconception_id": {"$ref": "#/$defs/key"}, "example": {"type": "string", "minLength": 1}, "correction": {"type": "string", "minLength": 1}}
+        }}
+      }
+    },
+    "question": {
+      "type": "object", "additionalProperties": false, "required": ["question_id", "target_concept_ids", "kind", "prompt"],
+      "properties": {"question_id": {"$ref": "#/$defs/key"}, "target_concept_ids": {"allOf": [{"$ref": "#/$defs/keys"}], "minItems": 1}, "kind": {"enum": ["initial", "clarification", "misconception", "application"]}, "prompt": {"type": "string", "minLength": 1}}
+    },
+    "challenge": {
+      "type": "object", "additionalProperties": false, "required": ["challenge_id", "target_concept_ids", "prompt", "expected_reasoning", "rubric_steps"],
+      "properties": {
+        "challenge_id": {"$ref": "#/$defs/key"}, "target_concept_ids": {"allOf": [{"$ref": "#/$defs/keys"}], "minItems": 1},
+        "prompt": {"type": "string", "minLength": 1}, "expected_reasoning": {"type": "string", "minLength": 1},
+        "rubric_steps": {"type": "array", "minItems": 1, "items": {
+          "type": "object", "additionalProperties": false, "required": ["criterion", "weight"],
+          "properties": {"criterion": {"type": "string", "minLength": 1}, "weight": {"type": "number", "exclusiveMinimum": 0}}
+        }}
+      }
+    }
+  }
+}

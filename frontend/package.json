@@ -1,0 +1,6 @@
+{
+  "name": "explainback-ai-contracts", "version": "0.0.0", "private": true,
+  "description": "Phase 0 TypeScript contracts only; no frontend application",
+  "scripts": { "typecheck": "tsc --noEmit" },
+  "devDependencies": { "typescript": ">=5.7 <6" }
+}

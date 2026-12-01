@@ -1,0 +1,32 @@
+name: Phase 0 foundation
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  foundation:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify repository foundation
+        shell: pwsh
+        run: ./scripts/Validate-Foundation.ps1
+      - name: Install provisional contract dependencies
+        run: python -m pip install -r backend/requirements-contracts.txt
+      - name: Validate Python contracts
+        run: python -m pytest backend/tests -q
+      - name: Validate draft content
+        run: python scripts/validate_content.py
+      - name: Export JSON schemas
+        run: python scripts/export_contract_schema.py
+      - name: Install provisional TypeScript dependency
+        run: npm --prefix frontend install --ignore-scripts
+      - name: Check TypeScript contracts
+        run: npm --prefix frontend run typecheck

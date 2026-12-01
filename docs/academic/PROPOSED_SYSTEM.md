@@ -1,0 +1,4 @@
+# Proposed system
+The learner selects a topic and mode, reports confidence, explains a concept, optionally reviews a hosted transcript and receives evidence-grounded concept feedback. A modular monolith orchestrates hosted providers outside transactions. A deterministic engine computes required-rubric coverage and correctness among explicitly assessed evidence; question selection prioritizes unresolved essential concepts within eight turns. Prerequisite graphs and practical tasks guide transfer, while delayed review attempts update retention evidence.
+
+Version-controlled knowledge files and developer imports replace content administration. Student accounts/history are private. Five flagship features share a versioned concept/evidence model rather than independent opaque scores. Proposed components and algorithms remain unimplemented in Phase 0; contracts and fixtures establish the engineering boundary.

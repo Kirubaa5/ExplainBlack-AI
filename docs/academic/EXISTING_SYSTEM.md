@@ -1,0 +1,4 @@
+# Existing approaches and limits to investigate
+Keyword and TF-IDF scoring provide inexpensive interpretable baselines but may miss paraphrase and negation. Hosted embedding similarity retrieves semantic neighbors but similarity is not entailment. Structured LLM assessment offers flexible language handling but can hallucinate evidence or apply inconsistent grading. Oral examinations can probe reasoning but require reliable capture and assessment criteria. Retrieval practice and spaced repetition address retention but do not by themselves establish practical transfer.
+
+These are design motivations, not claims that every existing system lacks these capabilities. Consult verified research records; do not claim a first-ever integrated system. Experiments must test where simple baselines equal or outperform the proposed approach.

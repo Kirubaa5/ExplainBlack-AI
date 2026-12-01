@@ -1,0 +1,2 @@
+# Offline research workspace
+Reserved datasets/preprocessing/baselines/evaluation/experiments/reports directories. No dataset has been downloaded and no model trained or benchmark run. Only consented/licensed data may enter the project; private/raw datasets are ignored. Version manifests, licenses, splits, hashes and aggregate metrics, not personal transcripts. Use CPU TF-IDF/Logistic Regression and hosted APIs; no local foundation checkpoints/training.

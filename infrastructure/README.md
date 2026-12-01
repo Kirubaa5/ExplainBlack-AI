@@ -1,0 +1,4 @@
+# Infrastructure plan (not implemented in Phase 0)
+Phase 1: Docker Compose services postgres (supported pinned major, persistent volume, localhost-only dev port, pg_isready healthcheck) and backend (Python 3.11/3.12 slim, nonroot, dependency lock, health/readiness probes). Frontend Vite dev process remains host-run initially; Phase 7 builds static assets behind HTTPS reverse proxy. No Redis/Kafka/Celery/Kubernetes. Never mount Docker socket or use privileged containers.
+
+Use env_file only locally; deployment injects secrets via protected store, no baked keys/build args. API has no public DB port in production. Separate migration command obtains deployment lock; app starts only after successful migration. Backup/restore PostgreSQL and immutable content manifests; test restore before release. Do not write Dockerfiles with nonexistent app entrypoints in Phase 0.

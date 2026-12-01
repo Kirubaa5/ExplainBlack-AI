@@ -1,0 +1,141 @@
+{
+    "schema_version":  "1.0.0",
+    "status":  "planned_not_complete",
+    "subjects":  [
+                     {
+                         "topics":  [
+                                        {
+                                            "topic_id":  "python.variables",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.data_types",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.operators",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.control_flow",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.functions",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.collections",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.comprehensions",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.exceptions",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.object_oriented_programming",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "python.modules",
+                                            "status":  "planned"
+                                        }
+                                    ],
+                         "subject_id":  "python"
+                     },
+                     {
+                         "topics":  [
+                                        {
+                                            "topic_id":  "sql.relational_model",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.select_filter",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.sorting_limits",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.joins",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.aggregation",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.subqueries",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.constraints",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.normalization",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.transactions",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "sql.indexes",
+                                            "status":  "planned"
+                                        }
+                                    ],
+                         "subject_id":  "sql"
+                     },
+                     {
+                         "topics":  [
+                                        {
+                                            "topic_id":  "machine_learning.learning_paradigms",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.data_splitting",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.preprocessing",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.linear_regression",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.logistic_regression",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.decision_trees",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.evaluation_metrics",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.overfitting_regularization",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.clustering",
+                                            "status":  "planned"
+                                        },
+                                        {
+                                            "topic_id":  "machine_learning.cross_validation",
+                                            "status":  "planned"
+                                        }
+                                    ],
+                         "subject_id":  "machine_learning"
+                     }
+                 ]
+}
